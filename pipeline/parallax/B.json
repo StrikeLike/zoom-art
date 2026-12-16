@@ -1,0 +1,138 @@
+{
+ "image": "/home/claude/zoom-art/pipeline/works/the-swing/image.jpg",
+ "depth": "depth_half.npy",
+ "cta": [
+  "You may never see this page again.",
+  "The algorithm won't show us twice.",
+  "Follow @zoomed.art"
+ ],
+ "shots": [
+  {
+   "kind": "cover",
+   "text": "Find the hidden *man*.",
+   "view": [
+    0.5,
+    0.636,
+    1.027
+   ]
+  },
+  {
+   "kind": "game",
+   "top": true,
+   "view": [
+    0.5,
+    0.636,
+    1.027
+   ],
+   "view0": [
+    0.5,
+    0.636,
+    1.027
+   ],
+   "text": "A man is hiding in this painting. Find *him*.",
+   "hold": 5.2,
+   "count_from": 48,
+   "count_at": [
+    952,
+    392,
+    52
+   ]
+  },
+  {
+   "kind": "reveal",
+   "focus": [
+    0.19,
+    0.8,
+    0.28,
+    0.17
+   ],
+   "ring": [
+    0.148,
+    0.783,
+    0.045
+   ],
+   "text": "There. In the *roses*, looking up."
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.5,
+    0.6,
+    0.4,
+    0.28
+   ],
+   "text": "At her. She flies high, *laughing*."
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.25,
+    0.56,
+    0.11,
+    0.1
+   ],
+   "text": "Her shoe flies off. An *accident*?"
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.055,
+    0.55,
+    0.11,
+    0.19
+   ],
+   "text": "A stone cupid keeps the secret: *shh*."
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.81,
+    0.77,
+    0.2,
+    0.18
+   ],
+   "text": "In the shadows, an older man pulls the *ropes*."
+  },
+  {
+   "kind": "detail",
+   "view": [
+    0.5,
+    0.4497,
+    1.0
+   ],
+   "text": "Paris, 1767: a courtier ordered this for his *mistress*."
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.81,
+    0.77,
+    0.2,
+    0.18
+   ],
+   "text": "His wish: a *bishop* pushing the swing."
+  },
+  {
+   "kind": "detail",
+   "view": [
+    0.5,
+    0.4497,
+    1.0
+   ],
+   "text": "The first painter refused. Fragonard said *yes*."
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.36,
+    0.68,
+    0.5,
+    0.32
+   ],
+   "text": "Did you find him in 3 *seconds*?"
+  },
+  {
+   "kind": "cta"
+  }
+ ]
+}

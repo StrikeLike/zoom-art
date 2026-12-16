@@ -1,0 +1,131 @@
+{
+ "image": "/home/claude/zoom-art/pipeline/works/the-swing/image.jpg",
+ "depth": "depth_half.npy",
+ "cta": [
+  "You may never see this page again.",
+  "The algorithm won't show us twice.",
+  "Follow @zoomed.art"
+ ],
+ "shots": [
+  {
+   "kind": "cover",
+   "text": "He's hiding in the *roses*.",
+   "view": [
+    0.36,
+    0.58,
+    0.62
+   ]
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.5,
+    0.6,
+    0.4,
+    0.28
+   ],
+   "text": "She flies high in pink silk, *laughing*."
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.25,
+    0.56,
+    0.11,
+    0.1
+   ],
+   "text": "Her shoe flies off. An *accident*?"
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.19,
+    0.8,
+    0.28,
+    0.17
+   ],
+   "text": "Below her, a young man hides in the *roses*."
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.15,
+    0.785,
+    0.12,
+    0.09
+   ],
+   "text": "From down there, he has the best *view*."
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.055,
+    0.55,
+    0.11,
+    0.19
+   ],
+   "text": "Above him, a stone cupid says: *shh*."
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.81,
+    0.77,
+    0.2,
+    0.18
+   ],
+   "text": "In the shadows, an older man pulls the *ropes*."
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.776,
+    0.905,
+    0.08,
+    0.07
+   ],
+   "text": "Only the little dog *barks*."
+  },
+  {
+   "kind": "detail",
+   "view": [
+    0.5,
+    0.4497,
+    1.0
+   ],
+   "text": "Paris, 1767: a courtier ordered this for his *mistress*."
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.81,
+    0.77,
+    0.2,
+    0.18
+   ],
+   "text": "His wish: a *bishop* pushing the swing."
+  },
+  {
+   "kind": "detail",
+   "view": [
+    0.5,
+    0.4497,
+    1.0
+   ],
+   "text": "The first painter refused. Fragonard said *yes*."
+  },
+  {
+   "kind": "detail",
+   "focus": [
+    0.36,
+    0.68,
+    0.5,
+    0.32
+   ],
+   "text": "Would you have dared to paint *it*?"
+  },
+  {
+   "kind": "cta"
+  }
+ ]
+}
